@@ -1,0 +1,1 @@
+// seleziono la lampadina
